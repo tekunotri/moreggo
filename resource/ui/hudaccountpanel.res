@@ -17,32 +17,16 @@
 		"xpos"										"0"
 		"ypos"										"0"
 		"zpos"										"2"
-		"wide"										"200"
-		"tall"										"20"
+		"wide"										"22"
+		"tall"										"22"
 		"visible"									"1"
 		"enabled"									"1"
 		"labelText"									"%metal%"
 		"textAlignment"								"center"
-		"font"										"homenajereg24"
+		"font"										"homenajereg18"
 		"fgcolor"									"White"
-	}
-	"AccountValueShadow"
-	{
-		"ControlName"								"CExLabel"
-		"fieldName"									"AccountValueShadow"
-		"xpos"										"-1"
-		"ypos"										"-1"
-		"zpos"										"2"
-		"wide"										"200"
-		"tall"										"20"
-		"visible"									"1"
-		"enabled"									"1"
-		"labelText"									"%metal%"
-		"textAlignment"								"center"
-		"font"										"homenajereg24"
-		"fgcolor"									"Black"
-
-		"pin_to_sibling"							"AccountValue"
+		"paintBackground"							"1"
+		"bgcolor_override"							"TransparentLightBlack"
 	}
 
 

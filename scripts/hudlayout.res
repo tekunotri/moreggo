@@ -155,13 +155,13 @@
 	"CHudAccountPanel"
 	{
 		"fieldName"									"CHudAccountPanel"
-		"xpos"										"cs-0.5"
-		"ypos"										"c53"
-		"wide"										"200"
-		"tall"										"50"
+		"xpos"										"rs1-148"
+		"ypos"										"rs1-26"
+		"wide"										"22"
+		"tall"										"22"
 		"visible"									"1"
 		"enabled"									"1"
-		"PaintBackgroundType"						"2"
+		"PaintBackgroundType"						"0"
 	}
 	"CHealthAccountPanel"
 	{
