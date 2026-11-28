@@ -68,19 +68,39 @@
 	//==================================================================================================================================================
 	// UBERCHARGE METER
 	//==================================================================================================================================================
+	
+	//misaligned by 1 pixel, thanks source!!!!
+	"ChargeBG"
+	{
+		"ControlName"								"Panel"
+		"fieldName"									"ChargeBG"
+		"xpos"										"0"
+		"ypos"										"2"
+		"wide"										"80"
+		"tall"										"6"
+		"bgcolor_override"							"TransparentLightBlack"
+		"visible"		"1"
+		"pin_to_sibling"			"ChargeMeter"
+		"pin_corner_to_sibling"		"PIN_TOPLEFT"
+		"pin_to_sibling_corner"		"PIN_TOPLEFT"
+	}
 	"ChargeMeter"
 	{
 		"ControlName"								"ContinuousProgressBar"
 		"fieldName"									"ChargeMeter"
-		"xpos"										"0"
-		"ypos"										"rs1"
+		"xpos"										"rs1-44"
+		"ypos"										"rs1-44"
 		"zpos"										"2"
-		"wide"										"f0"
-		"tall"										"4"
+		"wide"										"80"
+		"tall"										"2"
 		"visible"									"1"
 		"enabled"									"1"
 		"proportionaltoparent"						"1"
+		"paintBackground"							"1"
+		"PaintBackgroundType"						"0"
+		"bgcolor_override"							"TransparentLightBlack"
 		"fgcolor_override"							"Ubercharge"
+
 	}
 
 	//==================================================================================================================================================
